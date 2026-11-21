@@ -1,5 +1,7 @@
 # 🔍 Spotlight
 
+[![Open in Hanzo](https://hanzo.app/badges/open-in-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/zeekay/zos-spotlight&ref=main&action=open) [![Edit with Hanzo](https://hanzo.app/badges/edit-with-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/zeekay/zos-spotlight&ref=main&action=edit)
+
 Universal search and command launcher for zOS (⌘K).
 
 ## Features
